@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soap N Shine — Handmade Organic Soaps & Gift Hampers</title>
+  <meta name="description" content="Handmade organic soaps in 16 scents, plus customised gift hampers. Order on WhatsApp.">
+  <meta name="theme-color" content="#3a1f2b">
+  <meta property="og:title" content="Soap N Shine — Cleanse · Care · Glow">
+  <meta property="og:description" content="Handmade organic soaps and customised gift hampers. Order on WhatsApp.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;0,900;1,500;1,700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Soap N Shine","description":"Handmade organic soaps and gift hampers","telephone":"+917550136164","sameAs":["https://instagram.com/soap_n_shine._"]}</script>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <header class="top" id="top-bar">
+    <a class="brand" href="#top" aria-label="Soap n Shine home"><span>SOAP <i>n</i> SHINE</span><small>Cleanse · Care · Glow</small></a>
+    <nav id="nav" aria-label="Main">
+      <a href="#soaps">Soaps</a>
+      <a href="#hampers">Hampers</a>
+      <a href="#order-info">How to order</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-btn" id="open-cart" type="button">Cart <span id="cart-count">0</span></button>
+    <button class="menu-btn" id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+    <section class="carousel" id="carousel" aria-roledescription="carousel" aria-label="Soap N Shine highlights">
+      <div class="bubbles" id="bubbles" aria-hidden="true"></div>
+      <div class="track" id="track"></div>
+      <button class="arrow" id="next" type="button" aria-label="Next slide">›</button>
+      <div class="dots" id="dots"></div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+    <section class="trending" aria-labelledby="trending-h">
+      <h2 id="trending-h">Trending <em>now.</em></h2>
+      <div class="rail" id="trending"></div>
+    </section>
+
+    <section id="soaps" class="shop" aria-labelledby="soaps-h">
+      <h2 id="soaps-h">The whole <em>lineup.</em></h2>
+      <p class="sub">Prices are per piece. New scents rotate in often, so message us if you don't see yours.</p>
+      <div class="chips" id="chips" role="group" aria-label="Filter by scent family"></div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section class="why" aria-labelledby="why-h">
+      <h2 id="why-h">Small batch, <em>big glow.</em></h2>
+      <div class="pillars">
+        <article class="pillar rv-block">
+          <span class="ico" aria-hidden="true"></span>
+          <h3>Handmade, start to finish</h3>
+          <p>Every bar is made by hand in small batches, so each one gets proper attention.</p>
+        </article>
+        <article class="pillar rv-block">
+          <span class="ico" aria-hidden="true"></span>
+          <h3>A scent for every mood</h3>
+          <p>Floral, fruity, herbal, creamy and classic, with new scents rotating in.</p>
+        </article>
+        <article class="pillar rv-block">
+          <span class="ico" aria-hidden="true"></span>
+          <h3>Ready to gift</h3>
+          <p>Pick single bars, or ask for a hamper put together for your occasion.</p>
+        </article>
+      </div>
+    </section>
+
+    <div class="marquee alt" aria-hidden="true"><div class="marquee-track rev" id="marquee2"></div></div>
+
+    <section class="moments" aria-labelledby="moments-h">
+      <h2 id="moments-h">Whatever the moment, <em>make it sparkle.</em></h2>
+      <div class="moment-grid">
+        <article class="moment m1 rv-block"><h3>Just because</h3><p>A fresh bar makes an ordinary Tuesday feel like a spa day.</p></article>
+        <article class="moment m2 rv-block"><h3>Little celebrations</h3><p>Birthdays, housewarmings, baby showers and return gifts.</p></article>
+        <article class="moment m3 rv-block"><h3>Thoughtful gifting</h3><p>Send a hamper and let the scents do the talking.</p></article>
+      </div>
+    </section>
+
+    <section id="hampers" class="hampers" aria-labelledby="hampers-h">
+      <div>
+        <h2 id="hampers-h">Gift hampers, <em>made your way.</em></h2>
+        <p>Tell us the occasion, your budget and your favourite scents, and we'll put a hamper together for you.</p>
+      </div>
+      <a class="btn primary" id="hamper-wa" href="#">Customise on WhatsApp</a>
+    </section>
+
+    <section id="order-info" class="info" aria-labelledby="info-h">
+      <h2 id="info-h">Three little steps <em>to your soaps.</em></h2>
+      <ol class="steps">
+        <li class="step rv-block"><h3>Choose your scents</h3><p>Add soaps to your cart.</p></li>
+        <li class="step rv-block"><h3>Send it on WhatsApp</h3><p>Enter your delivery details and your order opens in WhatsApp, ready to send.</p></li>
+        <li class="step rv-block"><h3>Confirm and glow</h3><p>We reply to confirm stock, delivery and payment.</p></li>
+      </ol>
+      <div class="info-grid">
+        <div>
+          <h3>Payment</h3>
+          <p><strong>UPI</strong> (GPay, PhonePe, Paytm): we share the details on WhatsApp once your order is confirmed.</p>
+          <p><strong>Cash on delivery</strong> where available, confirmed on WhatsApp.</p>
+        </div>
+        <div>
+          <h3>Delivery</h3>
+          <p>We ship by post or courier. The charge depends on your location and the weight of your order, and we confirm it on WhatsApp. Prices on this site don't include delivery.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq" aria-labelledby="faq-h">
+      <h2 id="faq-h">Frequently <em>asked things.</em></h2>
+      <div class="faq-list">
+        <details><summary>How do I order?</summary><p>Add soaps to your cart, enter your details and send the order on WhatsApp. We confirm everything in the chat.</p></details>
+        <details><summary>How much is delivery?</summary><p>We ship by post or courier, so the charge depends on your location and the weight of your order. We tell you the exact amount on WhatsApp after you place your order.</p></details>
+        <details><summary>How can I pay?</summary><p>UPI (GPay, PhonePe, Paytm) once your order is confirmed, or cash on delivery where available.</p></details>
+        <details><summary>Can I get a customised hamper?</summary><p>Yes. Message us the occasion, your budget and your favourite scents, and we'll put one together.</p></details>
+        <details><summary>I don't see my favourite scent.</summary><p>Message us. New scents rotate in often, and we may be able to make it.</p></details>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Ready to <em>glow?</em></h2>
+      <p>WhatsApp for orders and custom hampers. Instagram for new batches.</p>
+      <div class="actions">
+        <a class="btn primary" id="contact-wa" href="#">WhatsApp +91 75501 36164</a>
+        <a class="btn" href="https://instagram.com/soap_n_shine._" target="_blank" rel="noopener">@soap_n_shine._ on Instagram</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>Soap n Shine · Cleanse · Care · Glow</footer>
+
+  <dialog id="cart" aria-labelledby="cart-h">
+    <form method="dialog" class="cart-head">
+      <h2 id="cart-h">Your cart</h2>
+      <button class="icon-btn" aria-label="Close cart">✕</button>
+    </form>
+    <div id="cart-items" class="cart-items"></div>
+    <form id="order-form" class="order" novalidate>
+      <fieldset>
+        <legend>Payment</legend>
+        <label><input type="radio" name="pay" value="UPI" checked> UPI</label>
+        <label><input type="radio" name="pay" value="Cash on delivery"> Cash on delivery</label>
+      </fieldset>
+      <label>Your name <input name="name" autocomplete="name" required></label>
+      <label>Phone number <input name="phone" type="tel" inputmode="numeric" autocomplete="tel" required></label>
+      <label>Delivery address <textarea name="address" rows="2" autocomplete="street-address" required></textarea></label>
+      <label>Notes (optional) <input name="notes" placeholder="Occasion, customisation…"></label>
+      <p class="error" id="form-error" role="alert"></p>
+      <dl class="totals">
+        <div><dt>Subtotal</dt><dd id="subtotal">₹0</dd></div>
+        <div><dt>Delivery</dt><dd>Confirmed on WhatsApp</dd></div>
+      </dl>
+      <button class="btn primary wide" type="submit">Send order on WhatsApp</button>
+      <p class="fine">WhatsApp opens with your order ready to send. We confirm stock, delivery charge and payment in the chat.</p>
+    </form>
+  </dialog>
+</body>
+</html>

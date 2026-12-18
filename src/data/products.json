@@ -1,0 +1,19 @@
+[
+  {"id": "green-apple", "name": "Green Apple", "price": 80, "tint": "#bfe3a4", "group": "Fruity", "featured": true},
+  {"id": "neem", "name": "Neem", "price": 70, "tint": "#a9cf9a", "group": "Herbal & earthy"},
+  {"id": "musk-flower", "name": "Musk Flower", "price": 80, "tint": "#e9c4d8", "group": "Floral"},
+  {"id": "blueberry", "name": "Blueberry", "price": 80, "tint": "#a9b4e6", "group": "Fruity", "featured": true},
+  {"id": "sandal-saffron", "name": "Sandal & Saffron", "price": 100, "tint": "#efc58a", "group": "Herbal & earthy", "featured": true},
+  {"id": "lux", "name": "Lux", "price": 70, "tint": "#f4c9d2", "group": "Classic"},
+  {"id": "rose", "name": "Rose", "price": 80, "tint": "#f0a9ba", "group": "Floral", "featured": true},
+  {"id": "coconut", "name": "Coconut", "price": 70, "tint": "#efe3cf", "group": "Fruity"},
+  {"id": "jasmine", "name": "Jasmine", "price": 70, "tint": "#f6efd2", "group": "Floral"},
+  {"id": "multani-mitti", "name": "Multani Mitti", "price": 90, "tint": "#d9c2a0", "group": "Herbal & earthy"},
+  {"id": "camphor", "name": "Camphor", "price": 70, "tint": "#cfe6ea", "group": "Herbal & earthy"},
+  {"id": "johnsons-baby", "name": "Johnson's Baby", "price": 70, "tint": "#f8d9e4", "group": "Classic"},
+  {"id": "coffee-coco", "name": "Coffee & Coco Scrub", "price": 100, "tint": "#b48a6e", "group": "Sweet & scrub", "featured": true},
+  {"id": "floral", "name": "Floral", "price": 70, "tint": "#f2b9d0", "group": "Floral"},
+  {"id": "lavender", "name": "Lavender", "price": 80, "tint": "#cdbbea", "group": "Floral"},
+  {"id": "vanilla", "name": "Vanilla", "price": 110, "tint": "#f3e2b8", "group": "Sweet & scrub", "featured": true},
+  {"id": "charcoal", "name": "Charcoal", "price": 110, "tint": "#7a747f", "group": "Herbal & earthy"}
+]
