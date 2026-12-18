@@ -1,5 +1,8 @@
 import './style.css';
-import products from './data/products.json';
+import raw from './data/products.json';
+
+// Lowest price first (soaps with the same price keep their order in products.json)
+const products = [...raw].sort((a, b) => a.price - b.price);
 
 const PHONE = '917550136164';
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
